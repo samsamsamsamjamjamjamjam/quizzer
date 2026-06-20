@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Law Study Quiz Generator</title>
+  <link rel="stylesheet" href="style.css.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Law Study Quiz Tool</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Generate Practice Quizzes</h1>
+    <h2>Upload or paste your materials and auto-generate quiz questions</h2>
+
+    <!-- Question Type Selection -->
+    <div class="question-type-selector">
+      <p>Select question types:</p>
+      <label>
+        <input type="checkbox" id="matchingCheckbox" checked>
+        Matching
+      </label>
+      <label>
+        <input type="checkbox" id="fillBlankCheckbox" checked>
+        Fill in the blanks
+      </label>
+      <label>
+        <input type="checkbox" id="trueFalseCheckbox" checked>
+        True / False
+      </label>
+    </div>
+
+    <!-- Text Input + File Upload -->
+    <div class="input-area">
+      <div class="paste-area">
+        <label for="textInput">Paste your text:</label><br>
+        <textarea id="textInput" rows="8" placeholder="Paste outline, case brief, or notes here..."></textarea>
+      </div>
+
+      <div class="file-area">
+        <label for="fileInput">Or upload a file (.txt, .docx):</label><br>
+        <input type="file" id="fileInput" accept=".txt,.docx">
+      </div>
+    </div>
+
+    <!-- Generate Button -->
+    <button class="btn" id="generateBtn">Generate Quiz</button>
+  </section>
+
+  <!-- Quiz Output -->
+  <section class="quiz-output">
+    <h2>Generated Quiz</h2>
+    <div class="grid" id="quizGrid">
+      <!-- Cards injected here by script.js -->
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
